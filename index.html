@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>REN-HACER Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Agenda Clínica</p>
+        <h1>REN-HACER</h1>
+        <p id="lastUpdate">Cargando agenda...</p>
+      </div>
+      <div class="bird">🐦</div>
+    </header>
+
+    <section class="summary">
+      <div class="card metric">
+        <span>Hoy</span>
+        <strong id="countToday">0</strong>
+        <small>citas</small>
+      </div>
+      <div class="card metric">
+        <span>Semana</span>
+        <strong id="countWeek">0</strong>
+        <small>citas</small>
+      </div>
+      <div class="card metric">
+        <span>Mes</span>
+        <strong id="countMonth">0</strong>
+        <small>citas</small>
+      </div>
+    </section>
+
+    <section class="card next-card">
+      <h2>Próxima cita</h2>
+      <div id="nextAppointment" class="next-appointment">Sin próximas citas</div>
+    </section>
+
+    <section class="tabs">
+      <button class="tab active" data-tab="today">Hoy</button>
+      <button class="tab" data-tab="week">Semana</button>
+      <button class="tab" data-tab="month">Mes</button>
+    </section>
+
+    <section class="card list-card">
+      <h2 id="listTitle">Agenda de hoy</h2>
+      <div id="agendaList" class="agenda-list"></div>
+    </section>
+
+    <footer>
+      <p>Dashboard privado de agenda. No contiene historias clínicas ni diagnósticos.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

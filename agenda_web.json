@@ -1,0 +1,26 @@
+{
+  "ultimaActualizacion": "2026-06-03 08:30",
+  "citas": [
+    {
+      "fecha": "2026-06-03",
+      "hora": "08:00",
+      "paciente": "Paciente 001",
+      "area": "Sesión terapéutica",
+      "estado": "Agendada"
+    },
+    {
+      "fecha": "2026-06-03",
+      "hora": "09:30",
+      "paciente": "Paciente 002",
+      "area": "Seguimiento",
+      "estado": "Agendada"
+    },
+    {
+      "fecha": "2026-06-04",
+      "hora": "10:00",
+      "paciente": "Paciente 003",
+      "area": "Plan terapéutico",
+      "estado": "Agendada"
+    }
+  ]
+}
