@@ -1,0 +1,157 @@
+{
+  "ultimaActualizacion": "3/6/2026, 18:16:09",
+  "citas": [
+    {
+      "fecha": "2026-06-03",
+      "hora": "07:45",
+      "paciente": "Fabricio Patiño",
+      "area": "Standby",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-03",
+      "hora": "09:15",
+      "paciente": "Crsitopher steve chica cabrera",
+      "area": "Inducción - Firma de documentos",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-05",
+      "hora": "20:00",
+      "paciente": "María Fernanda Brito",
+      "area": "Mi esposo no es el principio de la historia",
+      "estado": "Agendada",
+      "modalidad": "Online"
+    },
+    {
+      "fecha": "2026-06-07",
+      "hora": "09:00",
+      "paciente": "Melba Robles",
+      "area": "Análisis Familiar ",
+      "estado": "Agendada",
+      "modalidad": "Online"
+    },
+    {
+      "fecha": "2026-06-03",
+      "hora": "10:40",
+      "paciente": "Angel Méndez",
+      "area": "Inducción y firma de documentos",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-04",
+      "hora": "08:00",
+      "paciente": "Marco Bueno",
+      "area": "",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-05",
+      "hora": "09:00",
+      "paciente": "CENTERAVID REUNIÓN STAFF",
+      "area": "",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-01",
+      "hora": "10:45",
+      "paciente": "Gustavo Quezada",
+      "area": "Rapport e historia clinica",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-01",
+      "hora": "14:50",
+      "paciente": "Freddy Guanuchi",
+      "area": "Rapport e inicio de historia clínica",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-02",
+      "hora": "11:30",
+      "paciente": "Jose Barzallo",
+      "area": "Rapport e inicio de historia clínica",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-02",
+      "hora": "16:00",
+      "paciente": "John Cabrera",
+      "area": "Rapport Inducción y firma de documentos",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-02",
+      "hora": "08:00",
+      "paciente": "Emily Velasco",
+      "area": "",
+      "estado": "Agendada",
+      "modalidad": "Online"
+    },
+    {
+      "fecha": "2026-06-10",
+      "hora": "07:45",
+      "paciente": "Fabricio Patiño ",
+      "area": "standby",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-17",
+      "hora": "07:45",
+      "paciente": "Fabricio Patiño",
+      "area": "Standby",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-12",
+      "hora": "20:00",
+      "paciente": "Maria Fernanda Brito",
+      "area": "",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-19",
+      "hora": "20:00",
+      "paciente": "Maria Fernanda Brito",
+      "area": "",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-26",
+      "hora": "20:00",
+      "paciente": "Maria Fernanda Brito",
+      "area": "",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-06-09",
+      "hora": "08:00",
+      "paciente": "Emily Velasco",
+      "area": "",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    },
+    {
+      "fecha": "2026-07-03",
+      "hora": "20:00",
+      "paciente": "Maria Fernanda Brito ",
+      "area": "",
+      "estado": "Agendada",
+      "modalidad": "Presencial"
+    }
+  ]
+}
